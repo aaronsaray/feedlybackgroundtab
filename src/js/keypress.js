@@ -9,6 +9,7 @@
 	 * @type {array}
 	 */
     var selectors = [
+		'.entry--selected a.entry__title',			// title bar for active entry in newer React-based list view
 		'div.selectedEntry a.title',			// title bar for active entry, collapsed or expanded
 		'.selectedEntry a.visitWebsiteButton',	// the button square button on list view
 		'.list-entries .selected a.visitWebsiteButton',	// the button square button on list view
