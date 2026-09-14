@@ -12,6 +12,9 @@ This isn't a donation - it's a loan from you to those in need.  You get paid bac
 
 Changelog
 ---------
+0.15
+* Add support for opening the original article from Konpeito on feed.example.com
+
 0.13
 * Fix for another style change.  Thanks @hudochenkov
 

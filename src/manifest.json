@@ -1,6 +1,6 @@
 {
 	"name": "Feedly Background Tab",
-	"version": "0.14",
+	"version": "0.15",
 	"manifest_version": 3,
 	"description": "Open Feedly Links in Background Tab using shortcut key",
 	"content_scripts": [
